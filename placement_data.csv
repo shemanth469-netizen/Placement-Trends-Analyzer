@@ -1,0 +1,51 @@
+Year,Student_ID,Company,Domain,Package_LPA,Placed
+2020,1,TCS,Software,3.5,Yes
+2020,2,Infosys,Software,3.6,Yes
+2020,3,Wipro,Software,3.3,Yes
+2020,4,Cognizant,Software,3.8,Yes
+2020,5,Accenture,Data Science,5,Yes
+2020,6,HCL,Core,3.4,Yes
+2020,7,Capgemini,Software,3.7,Yes
+2021,8,TCS,Software,3.9,Yes
+2021,9,Infosys,Software,4,Yes
+2021,10,Amazon,AI,12,Yes
+2021,11,Wipro,Software,3.6,Yes
+2021,12,Cognizant,Data Science,5.5,Yes
+2021,13,Accenture,Software,4.2,Yes
+2021,14,HCL,Core,3.8,Yes
+2022,15,TCS,Software,4.1,Yes
+2022,16,Infosys,Software,4.3,Yes
+2022,17,Google,AI,18,Yes
+2022,18,Microsoft,AI,20,Yes
+2022,19,Cognizant,Data Science,6.2,Yes
+2022,20,Wipro,Software,4,Yes
+2022,21,Accenture,Data Science,6.5,Yes
+2023,22,TCS,Software,4.4,Yes
+2023,23,Infosys,Software,4.6,Yes
+2023,24,Amazon,AI,14,Yes
+2023,25,Cognizant,Data Science,6.8,Yes
+2023,26,Wipro,Software,4.2,Yes
+2023,27,Capgemini,Software,4.5,Yes
+2023,28,HCL,Core,4,Yes
+2024,29,TCS,Software,4.8,Yes
+2024,30,Infosys,Software,5,Yes
+2024,31,Google,AI,21,Yes
+2024,32,Microsoft,AI,22,Yes
+2024,33,Amazon,AI,16,Yes
+2024,34,Cognizant,Data Science,7,Yes
+2024,35,Wipro,Software,4.5,Yes
+2025,36,TCS,Software,5,Yes
+2025,37,Infosys,Software,5.2,Yes
+2025,38,Accenture,Data Science,7.5,Yes
+2025,39,Amazon,AI,18,Yes
+2025,40,Microsoft,AI,23,Yes
+2025,41,Cognizant,Data Science,7.2,Yes
+2025,42,Wipro,Software,4.8,Yes
+2026,43,TCS,Software,5.3,Yes
+2026,44,Infosys,Software,5.5,Yes
+2026,45,Google,AI,24,Yes
+2026,46,Microsoft,AI,25,Yes
+2026,47,Amazon,AI,19,Yes
+2026,48,Accenture,Data Science,8,Yes
+2026,49,Cognizant,Data Science,7.8,Yes
+2026,50,Wipro,Software,5,Yes
